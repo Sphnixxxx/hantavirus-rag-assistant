@@ -1,0 +1,69 @@
+# Core LangChain
+langchain
+langchain-community
+langchain-core
+langchain-text-splitters
+
+# LLM Providers
+langchain-huggingface
+langchain-openai
+transformers
+huggingface_hub
+
+# Embeddings
+sentence-transformers
+
+# Vector Database
+faiss-cpu
+chromadb
+
+# Document Loaders
+pypdf
+PyMuPDF
+unstructured
+python-docx
+docx2txt
+
+# API / Backend
+fastapi
+uvicorn
+
+# Environment Variables
+python-dotenv
+
+# Data Handling
+pandas
+numpy
+
+# Tokenization
+tiktoken
+
+# HTTP Requests
+requests
+
+# ML / Torch
+torch
+torchvision
+torchaudio
+
+# Utilities
+tqdm
+
+# Optional UI
+streamlit
+
+# Optional OCR
+pytesseract
+Pillow
+
+# Optional Web Scraping
+beautifulsoup4
+lxml
+
+# Optional Database
+sqlalchemy
+
+# Optional Logging
+loguru
+
+langchain-mistralai
